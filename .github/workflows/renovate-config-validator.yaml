@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 5
     container:
-      image: renovate/renovate:44.264.1@sha256:35777dd4aa87beee05ba64c7728a2c5e3c70687fdb654909710bac93c697efd1
+      image: renovate/renovate:45.13.0@sha256:aabe2fc3b823cd8194dc80e3cfcc3ed316773fa84bbc4a87a4278bbadc90dbc7
       options: --user root
     steps:
       - name: Checkout the repository
